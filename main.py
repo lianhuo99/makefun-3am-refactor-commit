@@ -9,6 +9,7 @@ entry.txt in the output directory, and printing it, is the whole job.
 
 import os
 
+# 122 characters, inside the 160-character gate, one sentence.
 ENTRY = (
     "refactor: deleted 3,000 lines nobody asked me to touch, but "
     "carefully preserved the one comment that said 'do not delete.'"
